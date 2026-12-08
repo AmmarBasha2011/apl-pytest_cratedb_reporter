@@ -1,0 +1,20 @@
+{
+  "name": "pytest_cratedb_reporter",
+  "package": "pytest-cratedb-reporter",
+  "version": "1.0.0",
+  "title": "مكتبة pytest_cratedb_reporter — مكتبة pytest_cratedb_reporter للغة APL للغة APL",
+  "description": "مكتبة pytest_cratedb_reporter للغة APL. كلمات عربية للغة APL تلف حزمة pytest_cratedb_reporter.",
+  "entry": "pytest_cratedb_reporter_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pytest-cratedb-reporter"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pytest_cratedb_reporter"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pytest_cratedb_reporter"
+}
